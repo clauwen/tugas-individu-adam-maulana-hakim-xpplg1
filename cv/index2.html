@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adam Maulana Hakim - Personal Website</title>
+    <link rel="shortcut icon" href="real one.png" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <h1>ADAM MAULANA HAKIM</h1>
+            <div class="nav-links">
+                <a href="#cv">CV</a>
+                <a href="#portofolio">Portofolio</a>
+                <a href="#kontak">Kontak</a>
+            </div>
+            <button id="theme-toggle" style="padding:8px 12px;border-radius:6px;border:1px solid rgba(44,62,80,0.08);background:transparent;cursor:pointer;">mode gelap</button>
+        </nav>
+    </header>
+    
+    <main>
+        <section class="hero">
+            <img src="me.jpg" alt="">
+            <p>Saya adalah murid pplg kelas 10 di SMK amaliah ciawi bogor</p>
+        </section>
+        
+        <section id="cv" class="section">
+            <div class="cv-content">
+                <h2>Curriculum Vitae</h2>
+                <p>Informasi mengenai edukasi, pengalaman projek dan pekerjaan yang dilakukan, dan kemampuan digital</p>
+                
+                <h3>Edukasi</h3>
+                    <a href="https://fathanmubina.com/" title="website fathan mubina" ><p>Fathan Mubina islamic boarding school</p></a>
+                    <a href="https://www.instagram.com/smpsumpahpemuda2?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" title="instagram smp sumpah pemuda 2"><p>SMP Sumpah Pemuda 2</p></a>
+                    <a href="https://smkamaliah.sch.id/" title="webite smk amaliah"><p>SMK Amaliah 1 jurusan pplg</p></a>
+           
+                
+                
+                <h3>pengalaman digital</h3>
+                <ul>
+                    <li><p>membuat website personal</p></li>
+                    <li><p>membuat projek aplikasi cuaca berbasis website</p></li>
+                    <li><p>membuat webite kalkulator dengan fokus penekanan logika JavaScript</p></li>
+                    <li><p>membuat game sederhana dengan tema pacman menggunakan software <a href="https://gdevelop.io/">Gdevelop</a></p></li>
+                </ul>   
+                <h3>Keahliian bekerja</h3>
+                <p>HTML, CSS, JavaScript, UI/UX Design, Project Management, berbahasa inggris (intermediate)</p>
+            </div>
+        </section>
+        
+        <section id="portofolio" class="section">
+            <div class="portfolio-content">
+                <h2>Portfolio</h2>
+                <p>Berikut adalah beberapa projek yang dikerjakan secara pribadi 
+                    untuk terus berlatih dan mempersiapkan diri akan tantangan masa depan:</p>
+                
+                <div class="portfolio-grid">
+                    <div class="portfolio-item">
+                        <div class="portfolio-img"><img src="gdev.png" alt="schreenshot dari projek" height="180px"></div>
+                        <div class="portfolio-info">
+                            <h3>Game tema pacman</h3>
+                            <p>Dikerjakan dalam waktu seminggu dengan monitoring guru</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-item">
+                        <div class="portfolio-img"><img src="calc.png" alt="" height="180px"></div>
+                        <div class="portfolio-info">
+                            <h3>kalkulator digital</h3>
+                            <p>Dikerjakan sebulan sebagai projek melatih skill dan adaptasi JavaScript <b>tanpa menggunakan framework</b></p>
+                        </div>
+                    </div>
+                    <div class="portfolio-item">
+                        <div class="portfolio-img"><img src="no mouth.png" alt="" height="180px"></div>
+                        <div class="portfolio-info">
+                            <h3>website personal</h3>
+                            <p>Dibuat untuk melatih skill css dan menghubungkan pelajaran teori dengan <b>praktik kerja asli</b></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="kontak" class="section">
+            <div class="contact-content">
+                <h2>Informasi Kontak</h2>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <h3>Nomor Telepon</h3>
+                        <p>+62 85890150718</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>Email</h3>
+                        <p><a href="mailto:clauwensinatra@gmail.com">clauwensinatra@gmail.com</a></p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>Instagram</h3>
+                        <p><a href="https://www.instagram.com/sisyphus_0_?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank">sisyphus_0_</a></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <footer>
+        <p>&copy; 2025 Adam Maulana Hakim. All rights reserved.</p>
+    </footer>
+    <script>
+        (function(){
+            const btn = document.getElementById('theme-toggle');
+            if(!btn) return;
+            const body = document.body;
+            const originalBg = getComputedStyle(body).background || '';
+            const darkBg = 'linear-gradient(to right, #0f1724 0%, #1f2a34 100%)';
+            let dark = false;
+            btn.addEventListener('click', function(){
+                if(!dark){
+                    body.style.background = darkBg;
+                    btn.textContent = 'mode cerah';
+                } else {
+                    body.style.background = originalBg;
+                    btn.textContent = 'mode gelap';
+                }
+                dark = !dark;
+            });
+        })();
+    </script>
+</body>
+</html>
